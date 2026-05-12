@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Encuesta de Satisfacción - BuenSabor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1>Encuesta de Satisfacción</h1>
+        <p class="subtitle">Cadena de Restaurantes BuenSabor</p>
+
+        <div class="form-group">
+            <label for="nombreCliente">Nombre del cliente</label>
+            <input type="text" id="nombreCliente" placeholder="Ej: Carla Soto">
+        </div>
+
+        <div class="form-group">
+            <label for="sucursal">Sucursal visitada</label>
+            <input type="text" id="sucursal" placeholder="Ej: BuenSabor Providencia">
+        </div>
+
+        <div class="criterios-header">
+            <span class="col-aspecto">ASPECTO EVALUADO</span>
+            <span class="col-calif">CALIF. (1-5)</span>
+            <span class="col-peso">PESO (%)</span>
+        </div>
+
+        <div class="fila">
+            <input type="text" id="aspecto1" value="Calidad de la comida">
+            <input type="number" id="calif1" placeholder="1-5">
+            <input type="number" id="peso1" placeholder="%">
+        </div>
+        <div class="fila">
+            <input type="text" id="aspecto2" value="Atención del personal">
+            <input type="number" id="calif2" placeholder="1-5">
+            <input type="number" id="peso2" placeholder="%">
+        </div>
+        <div class="fila">
+            <input type="text" id="aspecto3" value="Tiempo de espera">
+            <input type="number" id="calif3" placeholder="1-5">
+            <input type="number" id="peso3" placeholder="%">
+        </div>
+        <div class="fila">
+            <input type="text" id="aspecto4" value="Limpieza del local">
+            <input type="number" id="calif4" placeholder="1-5">
+            <input type="number" id="peso4" placeholder="%">
+        </div>
+        <div class="fila">
+            <input type="text" id="aspecto5" value="Relación precio/calidad">
+            <input type="number" id="calif5" placeholder="1-5">
+            <input type="number" id="peso5" placeholder="%">
+        </div>
+
+        <div class="suma-pesos-barra">
+            <span>Suma actual de pesos:</span>
+            <span id="sumaActual">0%</span>
+        </div>
+
+        <button id="btnCalcular">Calcular satisfacción</button>
+
+        <div id="resultadoArea"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #666464; 
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+    margin: 0;
+}
+
+.main-container {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    max-width: 560px; 
+    width: 100%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #4a2c6a;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #7b5da0;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #4a2c6a;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+input[type="text"], 
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d1d1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+
+.criterios-header {
+    display: flex;
+    gap: 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #6c757d;
+    margin-top: 25px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.fila {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+
+.fila input[type="text"] { flex: 3; } 
+.fila input[type="number"] { flex: 1; text-align: center; } 
+
+
+.suma-pesos-barra {
+    background-color: #f8f4fc;
+    padding: 15px 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    color: #4a2c6a;
+    font-weight: 500;
+}
+
+#sumaActual {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #b05a5a; 
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #5670c5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #4a2c6a;
+}
+
+
+.error-box {
+    margin-top: 25px;
+    background-color: #fdeaea; 
+    border-left: 5px solid #d9534f;
+    padding: 15px 20px;
+    border-radius: 4px;
+}
+
+.error-box h4 {
+    color: #a94442;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.error-box ul {
+    color: #a94442;
+    margin: 0;
+    padding-left: 20px;
+}
+
+
+.resultado-box {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.resultado-box h2 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+
+.verde { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; } /* Promotor */
+.azul { background-color: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }   /* Satisfecho */
+.naranjo { background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; }/* Neutral */
+.rojo { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }   /* Detractor */
